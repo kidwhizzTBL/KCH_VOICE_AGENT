@@ -1,0 +1,7 @@
+{
+  "name": "King's College Hospital Voice Agent",
+  "description": "A comprehensive AI voice agent demo for King's College Hospital Dubai, featuring a live voice interface, prompt inspection, and hospital information dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
